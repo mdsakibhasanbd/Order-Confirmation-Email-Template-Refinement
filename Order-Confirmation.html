@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Confirmation | Watch Legion BD</title>
+    <style>
+      /* Reset and base styles */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      body {
+        background-color: #f7f9fc;
+        color: #333;
+        line-height: 1.6;
+        padding: 20px;
+      }
+
+      .email-container {
+        max-width: 600px;
+        margin: 0 auto;
+        background-color: #ffffff;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+      }
+
+      /* Header */
+      .email-header {
+        background: linear-gradient(140deg, #000000 50%, #57606e 100%);
+        color: white;
+        padding: 30px 20px;
+        text-align: center;
+      }
+
+      .logo {
+        font-size: 28px;
+        font-weight: 700;
+        margin-bottom: 10px;
+        letter-spacing: 1px;
+      }
+
+      .order-confirmed {
+        font-size: 20px;
+        opacity: 0.9;
+        margin-top: 10px;
+      }
+
+      /* Content */
+      .email-content {
+        padding: 30px;
+      }
+
+      .greeting {
+        font-size: 18px;
+        margin-bottom: 20px;
+        color: #1a3a8f;
+      }
+
+      .message-box {
+        background-color: #f0f7ff;
+        border-left: 4px solid #2d5cc2;
+        padding: 20px;
+        border-radius: 0 8px 8px 0;
+        margin-bottom: 30px;
+      }
+
+      .message-box p {
+        margin-bottom: 10px;
+      }
+
+      .shop-info {
+        background-color: #f9f9f9;
+        border-radius: 8px;
+        padding: 20px;
+        margin-bottom: 30px;
+        border: 1px solid #eaeaea;
+      }
+
+      .info-title {
+        color: #1a3a8f;
+        font-size: 18px;
+        margin-bottom: 15px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .info-detail {
+        margin-bottom: 12px;
+        display: flex;
+        align-items: flex-start;
+      }
+
+      .info-label {
+        font-weight: 600;
+        min-width: 120px;
+        color: #555;
+      }
+
+      .info-value {
+        color: #333;
+        flex: 1;
+      }
+
+      /* Button */
+      .receipt-button {
+        display: block;
+        width: 100%;
+        background: linear-gradient(135deg, #000000 0%, #57606e 100%);
+        color: white;
+        text-align: center;
+        padding: 16px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 18px;
+        margin: 30px 0;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 6px rgba(45, 92, 194, 0.2);
+      }
+
+      .receipt-button:hover {
+        background: linear-gradient(135deg, #000000 0%, #57606e 100%);
+        transform: translateY(-2px);
+        box-shadow: 0 6px 12px rgba(45, 92, 194, 0.3);
+      }
+
+      .receipt-button:active {
+        transform: translateY(0);
+      }
+      /* Responsive */
+      @media (max-width: 600px) {
+        .email-content,
+        .email-footer {
+          padding: 20px;
+        }
+
+        .info-detail {
+          flex-direction: column;
+          margin-bottom: 15px;
+        }
+
+        .info-label {
+          margin-bottom: 5px;
+          min-width: auto;
+        }
+
+        .email-header {
+          padding: 25px 15px;
+        }
+
+        .logo {
+          font-size: 24px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="email-container">
+      <!-- Header -->
+      <div class="email-header">
+        <div class="logo">⌚ Watch Legion BD</div>
+        <div class="order-confirmed">Order Confirmed!</div>
+      </div>
+
+      <!-- Content -->
+      <div class="email-content">
+        <h2 class="greeting">Hello,</h2>
+
+        <div class="message-box">
+          <p>
+            Great news! We have received your order and our team is getting
+            everything ready for you.
+          </p>
+          <p>We will update you as soon as your order status changes.</p>
+        </div>
+
+        <div class="shop-info">
+          <h3 class="info-title">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+            Shop Information
+          </h3>
+
+          <div class="info-detail">
+            <div class="info-label">Shop Name:</div>
+            <div class="info-value">Watch Legion BD</div>
+          </div>
+
+          <div class="info-detail">
+            <div class="info-label">Shop Address:</div>
+            <div class="info-value">
+              SHOP 59/26/27 M R Delco Plaza, 2nd floor, Patuatuly, Islampur
+              Dhaka-1100, Dhaka, Bangladesh
+            </div>
+          </div>
+
+          <div class="info-detail">
+            <div class="info-label">Shop Number:</div>
+            <div class="info-value">+8801304168603</div>
+          </div>
+        </div>
+
+        <a href="#" class="receipt-button">View Your Receipt</a>
+      </div>
+    </div>
+  </body>
+</html>
